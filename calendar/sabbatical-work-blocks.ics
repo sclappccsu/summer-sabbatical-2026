@@ -1,0 +1,686 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Summer Sabbatical Project//Planning Blocks//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Summer Sabbatical Project Blocks
+X-WR-TIMEZONE:America/New_York
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:20260610-w1-1@sabbatical-project
+DTSTAMP:20260609T120000Z
+DTSTART;TZID=America/New_York:20260610T090000
+DTEND;TZID=America/New_York:20260610T110000
+SUMMARY:Sabbatical block: current site inventory
+DESCRIPTION:Week 1 task. Record current site state with screenshots and feature notes.
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Sabbatical project block starts in 15 minutes.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20260611-w1-2@sabbatical-project
+DTSTAMP:20260609T120000Z
+DTSTART;TZID=America/New_York:20260611T130000
+DTEND;TZID=America/New_York:20260611T150000
+SUMMARY:Sabbatical block: access and context audit
+DESCRIPTION:Week 1 task. Confirm hosting database files DNS registrar analytics and third party services.
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Sabbatical project block starts in 15 minutes.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20260612-w1-3@sabbatical-project
+DTSTAMP:20260609T120000Z
+DTSTART;TZID=America/New_York:20260612T100000
+DTEND;TZID=America/New_York:20260612T120000
+SUMMARY:Sabbatical block: logs and next week plan
+DESCRIPTION:Week 1 task. Update logs and choose first actions for backup and audit week.
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Sabbatical project block starts in 15 minutes.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20260615-w2-1@sabbatical-project
+DTSTAMP:20260609T120000Z
+DTSTART;TZID=America/New_York:20260615T090000
+DTEND;TZID=America/New_York:20260615T120000
+SUMMARY:Sabbatical block: database export
+DESCRIPTION:Week 2 task. Export database and document restoration notes.
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Sabbatical project block starts in 15 minutes.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20260616-w2-2@sabbatical-project
+DTSTAMP:20260609T120000Z
+DTSTART;TZID=America/New_York:20260616T090000
+DTEND;TZID=America/New_York:20260616T120000
+SUMMARY:Sabbatical block: files and media backup
+DESCRIPTION:Week 2 task. Copy site files uploads and media assets.
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Sabbatical project block starts in 15 minutes.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20260617-w2-3@sabbatical-project
+DTSTAMP:20260609T120000Z
+DTSTART;TZID=America/New_York:20260617T130000
+DTEND;TZID=America/New_York:20260617T160000
+SUMMARY:Sabbatical block: local environment
+DESCRIPTION:Week 2 task. Create local or staging environment for inspection.
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Sabbatical project block starts in 15 minutes.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20260618-w2-4@sabbatical-project
+DTSTAMP:20260609T120000Z
+DTSTART;TZID=America/New_York:20260618T090000
+DTEND;TZID=America/New_York:20260618T120000
+SUMMARY:Sabbatical block: technical audit
+DESCRIPTION:Week 2 task. Identify platform versions dependencies and blockers.
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Sabbatical project block starts in 15 minutes.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20260619-w2-5@sabbatical-project
+DTSTAMP:20260609T120000Z
+DTSTART;TZID=America/New_York:20260619T090000
+DTEND;TZID=America/New_York:20260619T130000
+SUMMARY:Sabbatical block: verify backups
+DESCRIPTION:Week 2 task. Verify backup completeness and document restore path.
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Sabbatical project block starts in 15 minutes.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20260622-w3-1@sabbatical-project
+DTSTAMP:20260609T120000Z
+DTSTART;TZID=America/New_York:20260622T090000
+DTEND;TZID=America/New_York:20260622T120000
+SUMMARY:Sabbatical block: local site load
+DESCRIPTION:Week 3 task. Confirm local or staging site loads.
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Sabbatical project block starts in 15 minutes.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20260623-w3-2@sabbatical-project
+DTSTAMP:20260609T120000Z
+DTSTART;TZID=America/New_York:20260623T090000
+DTEND;TZID=America/New_York:20260623T120000
+SUMMARY:Sabbatical block: feature testing
+DESCRIPTION:Week 3 task. Test pages navigation search browse images links and database views.
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Sabbatical project block starts in 15 minutes.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20260624-w3-3@sabbatical-project
+DTSTAMP:20260609T120000Z
+DTSTART;TZID=America/New_York:20260624T090000
+DTEND;TZID=America/New_York:20260624T120000
+SUMMARY:Sabbatical block: deprecated components
+DESCRIPTION:Week 3 task. Identify broken outdated or risky components.
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Sabbatical project block starts in 15 minutes.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20260625-w3-4@sabbatical-project
+DTSTAMP:20260609T120000Z
+DTSTART;TZID=America/New_York:20260625T090000
+DTEND;TZID=America/New_York:20260625T120000
+SUMMARY:Sabbatical block: modernization path
+DESCRIPTION:Week 3 task. Decide minimum modernization path.
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Sabbatical project block starts in 15 minutes.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20260625-w3-5@sabbatical-project
+DTSTAMP:20260609T120000Z
+DTSTART;TZID=America/New_York:20260625T130000
+DTEND;TZID=America/New_York:20260625T150000
+SUMMARY:Sabbatical block: must fix triage
+DESCRIPTION:Week 3 task. Separate must fix issues from nice to fix issues.
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Sabbatical project block starts in 15 minutes.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20260626-w3-6@sabbatical-project
+DTSTAMP:20260609T120000Z
+DTSTART;TZID=America/New_York:20260626T090000
+DTEND;TZID=America/New_York:20260626T130000
+SUMMARY:Sabbatical block: decisions and tradeoffs
+DESCRIPTION:Week 3 task. Record technical decisions risks and next week work.
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Sabbatical project block starts in 15 minutes.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20260629-w4-1@sabbatical-project
+DTSTAMP:20260609T120000Z
+DTSTART;TZID=America/New_York:20260629T090000
+DTEND;TZID=America/New_York:20260629T120000
+SUMMARY:Sabbatical block: compatibility updates
+DESCRIPTION:Week 4 task. Apply required compatibility updates.
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Sabbatical project block starts in 15 minutes.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20260630-w4-2@sabbatical-project
+DTSTAMP:20260609T120000Z
+DTSTART;TZID=America/New_York:20260630T090000
+DTEND;TZID=America/New_York:20260630T120000
+SUMMARY:Sabbatical block: path and media fixes
+DESCRIPTION:Week 4 task. Fix broken paths media links or database issues.
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Sabbatical project block starts in 15 minutes.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20260701-w4-3@sabbatical-project
+DTSTAMP:20260609T120000Z
+DTSTART;TZID=America/New_York:20260701T130000
+DTEND;TZID=America/New_York:20260701T160000
+SUMMARY:Sabbatical block: compare updated site
+DESCRIPTION:Week 4 task. Test updated site against live site.
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Sabbatical project block starts in 15 minutes.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20260702-w4-4@sabbatical-project
+DTSTAMP:20260609T120000Z
+DTSTART;TZID=America/New_York:20260702T090000
+DTEND;TZID=America/New_York:20260702T120000
+SUMMARY:Sabbatical block: staging checklist
+DESCRIPTION:Week 4 task. Prepare deployment checklist and rollback notes.
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Sabbatical project block starts in 15 minutes.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20260703-w4-5@sabbatical-project
+DTSTAMP:20260609T120000Z
+DTSTART;TZID=America/New_York:20260703T100000
+DTEND;TZID=America/New_York:20260703T140000
+SUMMARY:Sabbatical block: modernization closeout
+DESCRIPTION:Week 4 task. Record practical code choices and staging readiness.
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Sabbatical project block starts in 15 minutes.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20260706-w5-1@sabbatical-project
+DTSTAMP:20260609T120000Z
+DTSTART;TZID=America/New_York:20260706T090000
+DTEND;TZID=America/New_York:20260706T120000
+SUMMARY:Sabbatical block: deploy to staging
+DESCRIPTION:Week 5 task. Deploy to CCSU Library affiliated staging environment.
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Sabbatical project block starts in 15 minutes.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20260707-w5-2@sabbatical-project
+DTSTAMP:20260609T120000Z
+DTSTART;TZID=America/New_York:20260707T090000
+DTEND;TZID=America/New_York:20260707T120000
+SUMMARY:Sabbatical block: database and permissions
+DESCRIPTION:Week 5 task. Confirm database connection and file permissions.
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Sabbatical project block starts in 15 minutes.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20260708-w5-3@sabbatical-project
+DTSTAMP:20260609T120000Z
+DTSTART;TZID=America/New_York:20260708T090000
+DTEND;TZID=America/New_York:20260708T120000
+SUMMARY:Sabbatical block: staging feature test
+DESCRIPTION:Week 5 task. Test media navigation search browse and core data pages.
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Sabbatical project block starts in 15 minutes.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20260708-w5-4@sabbatical-project
+DTSTAMP:20260609T120000Z
+DTSTART;TZID=America/New_York:20260708T130000
+DTEND;TZID=America/New_York:20260708T160000
+SUMMARY:Sabbatical block: public URL behavior
+DESCRIPTION:Week 5 task. Test public and private URL behavior.
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Sabbatical project block starts in 15 minutes.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20260709-w5-5@sabbatical-project
+DTSTAMP:20260609T120000Z
+DTSTART;TZID=America/New_York:20260709T090000
+DTEND;TZID=America/New_York:20260709T120000
+SUMMARY:Sabbatical block: stakeholder review notes
+DESCRIPTION:Week 5 task. Prepare stakeholder review notes and known issues.
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Sabbatical project block starts in 15 minutes.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20260710-w5-6@sabbatical-project
+DTSTAMP:20260609T120000Z
+DTSTART;TZID=America/New_York:20260710T090000
+DTEND;TZID=America/New_York:20260710T120000
+SUMMARY:Sabbatical block: DNS decision points
+DESCRIPTION:Week 5 task. Identify domain and DNS decision points.
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Sabbatical project block starts in 15 minutes.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20260713-w6-1@sabbatical-project
+DTSTAMP:20260609T120000Z
+DTSTART;TZID=America/New_York:20260713T090000
+DTEND;TZID=America/New_York:20260713T120000
+SUMMARY:Sabbatical block: stakeholder feedback
+DESCRIPTION:Week 6 task. Collect and sort stakeholder review feedback.
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Sabbatical project block starts in 15 minutes.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20260714-w6-2@sabbatical-project
+DTSTAMP:20260609T120000Z
+DTSTART;TZID=America/New_York:20260714T090000
+DTEND;TZID=America/New_York:20260714T120000
+SUMMARY:Sabbatical block: launch blockers
+DESCRIPTION:Week 6 task. Fix launch blocking issues.
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Sabbatical project block starts in 15 minutes.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20260715-w6-3@sabbatical-project
+DTSTAMP:20260609T120000Z
+DTSTART;TZID=America/New_York:20260715T130000
+DTEND;TZID=America/New_York:20260715T160000
+SUMMARY:Sabbatical block: preservation inventory
+DESCRIPTION:Week 6 task. Create preservation package inventory.
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Sabbatical project block starts in 15 minutes.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20260716-w6-4@sabbatical-project
+DTSTAMP:20260609T120000Z
+DTSTART;TZID=America/New_York:20260716T090000
+DTEND;TZID=America/New_York:20260716T120000
+SUMMARY:Sabbatical block: CTDA requirements
+DESCRIPTION:Week 6 task. Confirm CTDA deposit requirements.
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Sabbatical project block starts in 15 minutes.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20260717-w6-5@sabbatical-project
+DTSTAMP:20260609T120000Z
+DTSTART;TZID=America/New_York:20260717T100000
+DTEND;TZID=America/New_York:20260717T140000
+SUMMARY:Sabbatical block: preservation scope
+DESCRIPTION:Week 6 task. Decide what gets preserved and record the rationale.
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Sabbatical project block starts in 15 minutes.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20260721-w7-1@sabbatical-project
+DTSTAMP:20260609T120000Z
+DTSTART;TZID=America/New_York:20260721T190000
+DTEND;TZID=America/New_York:20260721T200000
+SUMMARY:Sabbatical light block: CTDA metadata
+DESCRIPTION:Field school week. Draft CTDA descriptive metadata.
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Sabbatical project block starts in 15 minutes.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20260723-w7-2@sabbatical-project
+DTSTAMP:20260609T120000Z
+DTSTART;TZID=America/New_York:20260723T190000
+DTEND;TZID=America/New_York:20260723T200000
+SUMMARY:Sabbatical light block: preservation readme
+DESCRIPTION:Field school week. Draft preservation package readme.
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Sabbatical project block starts in 15 minutes.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20260725-w7-3@sabbatical-project
+DTSTAMP:20260609T120000Z
+DTSTART;TZID=America/New_York:20260725T100000
+DTEND;TZID=America/New_York:20260725T120000
+SUMMARY:Sabbatical light block: organize preservation files
+DESCRIPTION:Field school week. Organize preservation files and questions.
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Sabbatical project block starts in 15 minutes.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20260726-w7-4@sabbatical-project
+DTSTAMP:20260609T120000Z
+DTSTART;TZID=America/New_York:20260726T160000
+DTEND;TZID=America/New_York:20260726T180000
+SUMMARY:Sabbatical light block: field school closeout
+DESCRIPTION:Field school week. Update logs and record CTDA questions.
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Sabbatical project block starts in 15 minutes.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20260728-w8-1@sabbatical-project
+DTSTAMP:20260609T120000Z
+DTSTART;TZID=America/New_York:20260728T190000
+DTEND;TZID=America/New_York:20260728T200000
+SUMMARY:Sabbatical light block: sample size
+DESCRIPTION:Field school week. Choose proposed sample size for data enrichment.
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Sabbatical project block starts in 15 minutes.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20260730-w8-2@sabbatical-project
+DTSTAMP:20260609T120000Z
+DTSTART;TZID=America/New_York:20260730T190000
+DTEND;TZID=America/New_York:20260730T200000
+SUMMARY:Sabbatical light block: source fields
+DESCRIPTION:Field school week. Identify source fields in the biographical dataset.
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Sabbatical project block starts in 15 minutes.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20260801-w8-3@sabbatical-project
+DTSTAMP:20260609T120000Z
+DTSTART;TZID=America/New_York:20260801T100000
+DTEND;TZID=America/New_York:20260801T120000
+SUMMARY:Sabbatical light block: Schema.org notes
+DESCRIPTION:Field school week. Draft Schema.org mapping notes.
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Sabbatical project block starts in 15 minutes.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20260802-w8-4@sabbatical-project
+DTSTAMP:20260609T120000Z
+DTSTART;TZID=America/New_York:20260802T160000
+DTEND;TZID=America/New_York:20260802T180000
+SUMMARY:Sabbatical light block: Wikidata cautions
+DESCRIPTION:Field school week. Draft Wikidata mapping notes and ethical cautions.
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Sabbatical project block starts in 15 minutes.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20260803-w9-1@sabbatical-project
+DTSTAMP:20260609T120000Z
+DTSTART;TZID=America/New_York:20260803T090000
+DTEND;TZID=America/New_York:20260803T120000
+SUMMARY:Sabbatical block: workflow document
+DESCRIPTION:Week 9 task. Complete Digital Conservation Workflow structure.
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Sabbatical project block starts in 15 minutes.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20260804-w9-2@sabbatical-project
+DTSTAMP:20260609T120000Z
+DTSTART;TZID=America/New_York:20260804T090000
+DTEND;TZID=America/New_York:20260804T120000
+SUMMARY:Sabbatical block: sample dataset
+DESCRIPTION:Week 9 task. Complete sample dataset and mapping notes.
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Sabbatical project block starts in 15 minutes.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20260805-w9-3@sabbatical-project
+DTSTAMP:20260609T120000Z
+DTSTART;TZID=America/New_York:20260805T090000
+DTEND;TZID=America/New_York:20260805T120000
+SUMMARY:Sabbatical block: preservation submission
+DESCRIPTION:Week 9 task. Complete preservation package or CTDA submission follow up.
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Sabbatical project block starts in 15 minutes.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20260805-w9-4@sabbatical-project
+DTSTAMP:20260609T120000Z
+DTSTART;TZID=America/New_York:20260805T130000
+DTEND;TZID=America/New_York:20260805T160000
+SUMMARY:Sabbatical block: stakeholder summary
+DESCRIPTION:Week 9 task. Write stakeholder summary and handoff notes.
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Sabbatical project block starts in 15 minutes.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20260806-w9-5@sabbatical-project
+DTSTAMP:20260609T120000Z
+DTSTART;TZID=America/New_York:20260806T090000
+DTEND;TZID=America/New_York:20260806T120000
+SUMMARY:Sabbatical block: buffer triage
+DESCRIPTION:Week 9 task. Identify any tasks requiring August buffer.
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Sabbatical project block starts in 15 minutes.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20260807-w9-6@sabbatical-project
+DTSTAMP:20260609T120000Z
+DTSTART;TZID=America/New_York:20260807T090000
+DTEND;TZID=America/New_York:20260807T120000
+SUMMARY:Sabbatical block: core completion closeout
+DESCRIPTION:Week 9 task. Finish core deliverable closeout and optional proposal outline.
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Sabbatical project block starts in 15 minutes.
+END:VALARM
+END:VEVENT
+END:VCALENDAR
+

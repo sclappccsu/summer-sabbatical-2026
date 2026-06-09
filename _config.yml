@@ -1,0 +1,13 @@
+title: Summer Sabbatical Project
+description: Planning hub for the African/Native Burials CT Conservation Project
+timezone: America/New_York
+markdown: kramdown
+baseurl: "/summer-sabbatical-2026"
+# If this is published as a project site at https://USER.github.io/REPO,
+# change baseurl to "/REPO" before publishing.
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default

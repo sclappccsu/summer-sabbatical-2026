@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
+    <meta name="description" content="{{ site.description }}">
+    <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="site-title" href="{{ '/' | relative_url }}">Summer Sabbatical Project</a>
+        <p class="site-subtitle">African/Native Burials CT Conservation Project</p>
+      </div>
+    </header>
+
+    <div class="wrap layout">
+      <nav class="sidebar" aria-label="Project navigation">
+        <a href="{{ '/' | relative_url }}">Overview</a>
+        <a href="{{ '/planning/sabbatical-project-tracker.html' | relative_url }}">Project Tracker</a>
+        <a href="{{ '/planning/weekly-checklists.html' | relative_url }}">Weekly Checklists</a>
+        <a href="{{ '/planning/github-pages-setup.html' | relative_url }}">GitHub Pages Setup</a>
+        <a href="{{ '/planning/google-calendar-tasks-workflow.html' | relative_url }}">Calendar + Tasks</a>
+        <a href="{{ '/planning/daily-planning-template.html' | relative_url }}">Daily Planner</a>
+        <a href="{{ '/planning/work-log.html' | relative_url }}">Work Log</a>
+        <a href="{{ '/planning/risk-register.html' | relative_url }}">Risk Register</a>
+        <a href="{{ '/planning/stakeholder-notes.html' | relative_url }}">Stakeholders</a>
+        <a href="{{ '/planning/decision-log.html' | relative_url }}">Decisions</a>
+        <a href="{{ '/planning/design-choices-log.html' | relative_url }}">Design Choices</a>
+        <a href="{{ '/planning/error-fix-log.html' | relative_url }}">Errors + Fixes</a>
+        <a href="{{ '/planning/suggestions-backlog.html' | relative_url }}">Suggestions</a>
+      </nav>
+
+      <main class="content" id="main">
+        {{ content }}
+      </main>
+    </div>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <p>Planning window: June 8-August 21, 2026. Active work target: June 8-August 7, 2026.</p>
+      </div>
+    </footer>
+  </body>
+</html>

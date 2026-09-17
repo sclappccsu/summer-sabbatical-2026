@@ -27,3 +27,4 @@ Use this log to keep the project inside the 20 hours/week cap and to make visibl
 |---|---|---:|---|---|
 | 2026-06-09 |  |  | Created initial planning tracker and logs. | Begin Week 1 access and stakeholder audit. |
 | 2026-06-09 |  |  | Added GitHub Pages-ready site structure and Google Calendar + Tasks workflow materials. | Publish to GitHub and import calendar blocks if desired. |
+| 2026-09-17 |  |  | Sent meeting request to Dr. Hermes and C. Jewell (ABGA) re: website migration/cutover. Emailed Michael Howser (CTDA) requesting restored access to ABGA's existing CTDA section, for uploading the WACZ preservation archive. | Await responses; schedule cutover-decision meeting once availability is confirmed. |

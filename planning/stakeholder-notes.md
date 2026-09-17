@@ -10,11 +10,11 @@ Use this file to prepare for and summarize stakeholder conversations.
 
 | Name / Group | Role | Questions / Needs | Status |
 |---|---|---|---|
-| Prof. Emerita Katherine Hermes | Project lead / historical scholarship | Confirm priorities for public site, data, and preservation framing. | To contact |
-| Hartford's Ancient Burying Ground Association | Community / project stakeholder | Confirm public access, URL, and representation concerns. | To contact |
+| Prof. Emerita Katherine Hermes | Project lead / historical scholarship | Confirm priorities for public site, data, and preservation framing. | Meeting requested 2026-09-17 (re: website migration) |
+| C. Jewell (Christine Jewell), Ancient Burying Ground Association | Community / project stakeholder | Confirm public access, URL, and representation concerns. | Meeting requested 2026-09-17 (re: website migration) |
 | Elihu Burritt Library Director | Library leadership / hosting and preservation context | Confirm institutional expectations and sustainability needs. | To contact |
 | Digital Humanities Librarian | DH / preservation workflow partner | Confirm workflow template needs and future reuse. | To contact |
-| CTDA contact | Preservation deposit path | Confirm deposit package requirements and metadata expectations. | To identify |
+| Michael Howser, CTDA | Preservation deposit path | ABGA previously had a CTDA section/account — this is a request to **restore access**, not a new-member inquiry. Confirm deposit package requirements for uploading the WACZ once access is back. | Emailed 2026-09-17 |
 
 ## Discussion Topics
 

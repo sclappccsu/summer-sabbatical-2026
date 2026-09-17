@@ -10,6 +10,8 @@ Start here:
 - [GitHub Pages setup](planning/github-pages-setup.md)
 - [Google Calendar + Tasks workflow](planning/google-calendar-tasks-workflow.md)
 - [Daily planning template](planning/daily-planning-template.md)
+- [Write-up plan](planning/writeup-plan.md)
+- [Digital Conservation Workflow (in progress)](workflow/README.md)
 - [Work log](planning/work-log.md)
 - [Risk register](planning/risk-register.md)
 - [Stakeholder notes](planning/stakeholder-notes.md)
